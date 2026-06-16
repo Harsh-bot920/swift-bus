@@ -1,0 +1,6 @@
+{
+  "name": "SwiftBus",
+  "description": "Premium bus ticket search and reservations portal featuring real-time seat mapping, filters, interactive booking flows, and ticket history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

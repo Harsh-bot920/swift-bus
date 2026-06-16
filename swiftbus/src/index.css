@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0058be;
+  --color-primary-container: #2170e4;
+  --color-on-primary: #ffffff;
+  --color-background: #f9f9ff;
+  --color-surface-container: #ecedf7;
+  --color-surface-container-low: #f2f3fd;
+  --color-on-surface: #191b23;
+  --color-secondary: #545f73;
+  --color-tertiary-container: #b75b00;
+  --color-outline-variant: #c2c6d6;
+  --color-on-secondary-fixed: #111c2d;
+  --color-secondary-fixed-dim: #bcc7de;
+  --color-tertiary-fixed: #ffdcc6;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --animate-spin-slow: spin 10s linear infinite;
+}
+
+/* Custom CSS utilities and custom animations */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-down {
+  animation: slideDown 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-spin-slow {
+  animation: spin 12s linear infinite;
+}
+
+@keyframes progressBar {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(10%); }
+  100% { transform: translateX(105%); }
+}
+
+.animate-progress-bar {
+  animation: progressBar 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Beautiful micro details for dialog scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
